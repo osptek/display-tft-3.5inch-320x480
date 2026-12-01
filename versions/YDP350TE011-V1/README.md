@@ -45,7 +45,6 @@
 | ---- | ---- |
 | 规格文档 | [`AXS15231E_Datasheet_V0.3_20251209-客户版(1)(1).pdf`](./datasheets/AXS15231E_Datasheet_V0.3_20251209-%E5%AE%A2%E6%88%B7%E7%89%88%281%29%281%29.pdf) |
 | 规格文档 | [`YDP350TE011-V1.pdf`](./datasheets/YDP350TE011-V1.pdf) |
-| 规格文档 | [`~~$YDP350TE011-V1.pdf`](./datasheets/~~%24YDP350TE011-V1.pdf) |
 | CAD 图纸 | [`YDP350TE011-V1(MIPI)_20260731 Model (1).pdf`](./cad/YDP350TE011-V1%28MIPI%29_20260731%20Model%20%281%29.pdf) |
 | CAD 图纸 | [`YDP350TE011-V1(MIPI)_20260731.dwg`](./cad/YDP350TE011-V1%28MIPI%29_20260731.dwg) |
 | 其他资料 | [`rgb-timing-320x480.png`](./misc/rgb-timing-320x480.png) |
