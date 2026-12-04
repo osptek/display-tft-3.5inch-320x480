@@ -9,6 +9,7 @@ They are reference code; adjust pins, backlight, touch and other settings to you
 | 例程 / Project | 平台 / Platform | 驱动 IC / Driver IC | 接口 / Interface | 说明 / Description |
 |---|---|---|---|---|
 | [`esp32p4-idf6_axs15231e-mipi-320x480_osptek-boot-anim_lvgl9`](./esp32p4-idf6_axs15231e-mipi-320x480_osptek-boot-anim_lvgl9/) | ESP32-P4 · ESP-IDF 6 | AXS15231E | MIPI | 开机动画+防撕裂+lvgl9 / Boot animation + anti-tearing + LVGL 9 |
+| [`esp32p4-idf6_axs15231e-mipi-320x480_osptek-boot-anim_lvgl9_ppa`](./esp32p4-idf6_axs15231e-mipi-320x480_osptek-boot-anim_lvgl9_ppa/) | ESP32-P4 · ESP-IDF 6 | AXS15231E | MIPI | 开机动画 + LVGL 9 + PPA旋转屏幕 / Boot animation + LVGL 9 + PPA Screen Rotation |
 | [`rk3506-buildroot-axs15231e-mipi-320x480`](./rk3506-buildroot-axs15231e-mipi-320x480/) | Rockchip RK3506 · Linux | AXS15231E | MIPI | 设备树与触摸驱动参考、I2C 触摸驱动添加指南 / Device tree and touch driver reference, I2C touch driver guide |
 
 如有问题请联系技术支持。 / Contact technical support if you have questions.
